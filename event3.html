@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="stop">click</button>
+    <script>
+        function sayhii(){
+            alert("hyy");
+        }
+        const btn=document.getElementById("stop");
+        btn=addEventListener("click",sayhii);
+        //remove listener after 5 seconds
+        setTimeout(()=>{
+            bt.removeEventListener("click",sayhii);
+            console.log("close event");
+        },5000);
+
+    </script>
+    
+</body>
+</html>

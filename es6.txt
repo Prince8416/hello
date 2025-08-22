@@ -1,0 +1,13 @@
+Es6+concept(let,const,arrow,template,litterals,destructure,spreed,/rest/module)
+
+
+arrow functin
+//1 shrter syntax fr functin
+
+
+template litterals arrow
+
+
+spread :expands arrays/objects
+rest: collect arguments into array
+module:

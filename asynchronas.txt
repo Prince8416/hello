@@ -1,0 +1,61 @@
+asynchronous javascript concept :
+1. callback
+A call back is a function argument as an another to be function to be executed later;
+
+ why is callback:
+ 1. handling user input or events
+ 2. making api request or networks call
+ 3.reading or writing file
+ 4. executing database quries
+
+ function callback(){
+    console.log("callback function executed")
+}
+
+function mainfuntion(callback){
+    callback();
+}
+mainfuntion(callback);
+
+
+ how callback work 
+ 1. mainfunction take a callback as an argument
+ 2. the mainfunction executed its own code and the calls the callback function
+ 3. the calback function is executed after mainfunction has completed its work
+
+
+ problem : if multiple async task depend on each other ,callback may become nested;
+
+
+ promise: represents a value that may be availabe now ,later or never;
+1. pending : initial state ,neither fullfiled nor rejected;
+2. fullfiled : successfull operation promise is resolved
+3. rejected: failed operation,promise rejected;
+
+ why use promise ?
+ 1. making api request or network calls
+ 2. reading or writting files
+ 3 executing databse quries
+ 4 handling user input or events
+ Promise.then((value)=>{
+    //
+ })
+ .catch((error)=>{
+
+ })
+
+
+ Aysn/Await:
+ async : makes function return a promise
+
+ await: pauses execution untill the promise resolve/rejected
+
+ async function example(){
+    try{
+        const value=await promises:
+        //handle successfull
+    }
+    catch(error){
+        //handle failed operation
+    }
+ }

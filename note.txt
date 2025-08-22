@@ -1,0 +1,6 @@
+// task create a simple to do list
+//1 input box +button
+//2 when clicked add new <li> toa list
+  //  3 each li shold also have delete button
+
+20/ onchange se input me  wrong email id dalne pr error aa jajye

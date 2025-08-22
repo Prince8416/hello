@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container"></div>
+    <script>
+        let newelement=document.createElement("p");
+        newelement.innerText="this is paragraph";
+        document.getElementById("container").appendChild(newelement);
+        //removes
+        let element=document.getElementById("container");
+        element.remove();
+    </script>
+    
+</body>
+</html>
